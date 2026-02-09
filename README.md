@@ -12,9 +12,9 @@ This guide is a high-level overview of topics you should dive deeper into, or be
 ### Starting Assumptions
 Some familiarity with math, programming, and some (at least intuitive) understanding of ML, and some "toy robotics":
 * At least some basic Python,
-* Some history with Linear Algebra (especially for understanding rotations, transformations) and Geometry (useful for 3D models)
-* Some insights into data science best practices like data handling/cleaning/training, algorithms and models, etc.
-* Some awareness/experience with basic electronics like microcontrollers and sensors (Arduino or Raspberry Pi, cameras, motion or ultrasonic detection, etc)
+* Some history with Linear Algebra (especially for understanding rotations, transformations) and Geometry (useful for 3D models) [I always recommend Khan Academy](https://www.khanacademy.org/)
+* Some insights into data science best practices like data handling/cleaning/training, algorithms and models, etc. [I have a playlist for Intro to Data Science](https://www.youtube.com/playlist?list=PLA91EvK7Dr_u95QXATCLDFgDiM3QuEiuF)
+* Some awareness/experience with basic electronics like microcontrollers and sensors (Arduino or Raspberry Pi, cameras, motion or ultrasonic detection, etc) [I have a playlist for microcontroller basics](https://www.youtube.com/playlist?list=PLA91EvK7Dr_uZfC8QRWU6ETB3tA66958w)
 
 ### The Journey
 There are many approaches we could take here: from academic & sending you to watch a lot of online lectures, to fully hands-on building with Kits or more expensive robot components, going full-AI with no-code and potentially no understanding of underlying principles, etc.
@@ -25,7 +25,7 @@ That being said, depending on your background, you may want to skip some parts o
 
 ### The Chapters
 
-We will try to keep a project throughout this guide and add everything we learn to it - I'll show multiple iterations of a Robot arm (made from scratch, made with electronics, made with 3D printing, the LeRobot SO101 AI-driven project)
+We will try to keep a project throughout this guide and add everything we learn to it - I'll show multiple iterations of a Robot arm (made from scratch, made with electronics, made with 3D printing, the LeRobot SO101 AI-driven project). [See the playlist for the Robot Arm Project.](https://www.youtube.com/playlist?list=PLA91EvK7Dr_t3BMHld1zLkzEQFPPG1A56)
 
 #### Starting with Electronics for accessibility
 1. Build your own thing from Scratch
@@ -42,5 +42,11 @@ We will try to keep a project throughout this guide and add everything we learn 
 8. Algorithms and Models (ACT, TensorFlow, PyTorch)
 9. Large Models (VLAs, Pi0)
 
+#### What's next?
 
 10. Go out there and build!
+
+
+### Some other great resource collections:
+* [Collection of Courses for Robotics](https://github.com/mithi/robotics-coursework?tab=readme-ov-file)
+* [Robotics resources - projects, books, etc.](https://github.com/akshetP/robotics-resources)
