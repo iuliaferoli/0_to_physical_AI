@@ -50,3 +50,4 @@ We will try to keep a project throughout this guide and add everything we learn 
 ### Some other great resource collections:
 * [Collection of Courses for Robotics](https://github.com/mithi/robotics-coursework?tab=readme-ov-file)
 * [Robotics resources - projects, books, etc.](https://github.com/akshetP/robotics-resources)
+* [BotsTest](https://botstest.com/) — [Physical AI learning roadmaps](https://botstest.com/roadmaps/) with practical paths for robot arms, ROS 2, and robot learning.
